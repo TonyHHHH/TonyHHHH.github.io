@@ -1,4 +1,12 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3D Bioprinted Hydrogel Scaffolds | Tony Hanna</title><link rel="stylesheet" href="style.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>3D Bioprinted Hydrogel Scaffolds | Tony Hanna</title><link rel="stylesheet" href="style.css"><style>
+.case .results a,.case .results img{display:block;padding:0}
+.case .results a:hover{outline:2px solid currentColor;outline-offset:-2px}
+.case .pair{display:grid;grid-template-columns:334fr 466fr;gap:4px}
+.case .results h3{margin:0;padding:12px 16px;font-size:1rem}
+.case .results figcaption{padding:14px 18px}
+.case .results{margin:22px 0 34px}
+.case article{min-width:0}
+</style></head><body>
 <nav class="nav"><div class="container nav-inner"><a class="brand" href="index.html">Tony <span>Hanna.</span></a><div class="nav-links"><a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="resume.html">Resume</a><a href="index.html#about">About</a><a class="pill" href="index.html#contact">Contact</a></div></div></nav>
 
 <main class="case container">
@@ -9,8 +17,11 @@
 <h2>From CAD to printed material</h2>
 <p>My capstone explored whether modifying an alginate hydrogel with a peptide could improve cell survival after printing. The material also needed to flow consistently and retain the shape I designed.</p>
 <p>I designed test patterns in Fusion 360 and printed them on a CELLINK BIO X. I compared the prints with the CAD models, looking for breaks in the lines and places where neighbouring strands merged. Those observations guided the next round of printing trials.</p>
+<figure class="results"><div class="pair"><a href="scaffold-rings.webp" aria-label="Enlarge image of Concentric hydrogel rings in a well beside a ruler"><img loading="lazy" src="scaffold-rings.webp" alt="Concentric hydrogel rings in a well beside a ruler"></a><a href="scaffold-lift.webp" aria-label="Enlarge image of A crosslinked hydrogel scaffold held with forceps"><img loading="lazy" src="scaffold-lift.webp" alt="A crosslinked hydrogel scaffold held with forceps"></a></div><figcaption>Two ring prints from different hydrogel blends. The view from above shows the spacing between strands. Lifting a scaffold with forceps shows how it held together after crosslinking.</figcaption></figure>
+<figure class="results"><a href="scaffold-prints.webp" aria-label="Enlarge image of Three cell-containing prints of the UTS logo in separate wells"><img loading="lazy" src="scaffold-prints.webp" alt="Three cell-containing prints of the UTS logo in separate wells"></a><figcaption>I printed the UTS logo three times with the same blend. The letters are easiest to pick out in the middle well. On the right, neighbouring strands have merged.</figcaption></figure>
 <h2>How I assessed cell viability</h2>
 <p>I used fluorescence microscopy to distinguish live and dead cells, then counted them in ImageJ. Comparing different regions helped me see how much the result depended on where I looked within a scaffold.</p>
+<figure class="results"><h3>Alginate alone</h3><a href="scaffold-alginate.webp" aria-label="Enlarge image of Three fluorescence fields from the alginate scaffold"><img loading="lazy" src="scaffold-alginate.webp" alt="Three fluorescence fields from the alginate scaffold"></a><h3>Alginate with peptide</h3><a href="scaffold-blend.webp" aria-label="Enlarge image of Three fluorescence fields from an alginate–peptide scaffold"><img loading="lazy" src="scaffold-blend.webp" alt="Three fluorescence fields from an alginate–peptide scaffold"></a><figcaption>Each row shows three locations in a printed scaffold. Green marks live cells and red marks dead cells. I counted individual cells because the brightness of a field alone can be misleading. Select either row to enlarge it.</figcaption></figure>
 <h2>What I found</h2>
 <p>The modified hydrogels showed higher cell viability than alginate alone in the regions I examined. Print consistency remained a challenge. More samples and longer observation periods would help establish whether the improvement persists.</p>
 </article>
