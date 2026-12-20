@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AnemoDetect | Tony Hanna</title><link rel="stylesheet" href="style.css"></head><body>
+<nav class="nav"><div class="container nav-inner"><a class="brand" href="index.html">Tony <span>Hanna.</span></a><div class="nav-links"><a href="index.html">Home</a><a href="projects.html" class="active">Projects</a><a href="resume.html">Resume</a><a href="index.html#about">About</a><a class="pill" href="index.html#contact">Contact</a></div></div></nav>
+
+<main class="case container">
+<a class="back" href="projects.html">← All projects</a>
+<header><div class="eyebrow">UTS Studio B · 2026</div><h1>AnemoDetect</h1><p class="lead">Can a smartphone photo of the inner eyelid help flag possible anaemia? Our team built a prototype to explore that question.</p><a class="btn btn-primary" href="https://anemodetect.com/" target="_blank" rel="noopener">Visit AnemoDetect ↗</a></header>
+<figure><a href="gradcam.png" aria-label="Open full-size figure"><img src="gradcam.png" alt="Inner eyelid image and three Grad-CAM heatmaps showing different regions of focus"></a><figcaption>The same image produced three different heatmaps. The simple CNN focused on the inner eyelid, while the other models also used surrounding tissue. Select the figure to enlarge it.</figcaption></figure>
+<div class="detail-grid"><article>
+<h2>What I tested</h2>
+<p>I compared two ways to adapt a pretrained image classifier. In one, I kept the learned image features fixed and trained the classifier on top. In the other, I let the model adjust those features to the eyelid photographs. I wanted to see how much the model gained from fine-tuning.</p>
+<h2>Why accuracy was misleading</h2>
+<p>Our team worked with 5,867 images and kept each participant’s photos in a single data split. Of the 885 validation images, 741 were labelled anaemic. Simply predicting anaemia every time would have scored 83.7% accuracy.</p>
+<p>Our simple CNN scored 82.8% but recognised only 20 of the 144 images labelled normal. EfficientNet-B0 recognised 116 of those 144 and achieved the best balanced accuracy of the three models at 70.9%. ResNet-50 had the highest validation ROC-AUC at 0.783.</p>
+<figure><img loading="lazy" src="validation.png" alt="EfficientNet-B0 correctly classified 116 normal and 454 anaemic validation images, missing 287 anaemic images and flagging 28 normal images."><figcaption>EfficientNet-B0 validation results. The 287 missed cases show why the model needs further work.</figcaption></figure>
+<h2>From notebook to web prototype</h2>
+<p>Our studio prototype combined classification, Grad-CAM heatmaps and a PDF report. The web version processes photos on the user’s device. The heatmaps helped us spot possible distractions in the image, but they cannot establish clinical relevance.</p>
+<p>These figures describe our studio validation study. AnemoDetect is an experimental demonstration and has not been clinically validated for diagnosis.</p>
+</article>
+<aside><div class="side-card"><div class="eyebrow">Skills &amp; tools</div><ul><li>Python and PyTorch</li><li>Transfer learning and fine-tuning</li><li>Participant-level data splitting</li><li>Model evaluation and class imbalance</li><li>Grad-CAM interpretation</li></ul></div></aside></div>
+<div class="buttons"><a class="btn" href="projects.html">All projects</a><a class="btn btn-primary" href="hydrogel-scaffolds.html">3D Bioprinted Hydrogel Scaffolds →</a></div></main><footer class="footer"><div class="container footer-inner"><span>© <span id="year"></span> Tony Hanna.</span><span>Completed Academic Projects · <a href="https://www.linkedin.com/in/tonyhanna03" target="_blank" rel="noopener">LinkedIn</a></span></div></footer><script src="script.js"></script></body></html>
